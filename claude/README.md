@@ -5,10 +5,11 @@
 Keplero runs AI agents that answer customers on WhatsApp, web chat, email, Instagram, Messenger and phone. This plugin connects Claude, ChatGPT and Codex to your Keplero account, so you can manage your agents from the conversation:
 
 - read and reply to conversations, take one over from the AI or hand it back, add labels, notes and reminders;
+- export conversations in one file to analyse many of them at once;
 - see chat, voice, operator and campaign analytics over any period;
-- manage contacts, contact lists and the lead pipeline;
+- manage contacts, contact lists and the lead pipeline, and import contacts from a CSV file;
 - check calendars, book, move or cancel appointments;
-- update the agent's knowledge base (FAQs, documents, websites) and its prompt;
+- update the agent's knowledge base (FAQs, documents, websites) and its prompt, then test how it answers as a customer would;
 - prepare, test and launch WhatsApp and phone campaigns.
 
 ## Requirements
